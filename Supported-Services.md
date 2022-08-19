@@ -12,7 +12,7 @@
   <tr>
     <td>esa.io</td>
     <td>1.0.0</td>
-    <td>&nbsp;</td>
+    <td>証憑取得はスクリーンショットとして暫定対応</td>
     <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/esa-io.fetcher.ts">ソースコード</a></td>
   </tr>
   <tr>
@@ -24,7 +24,7 @@
   <tr>
     <td>Heroku</td>
     <td>1.0.0</td>
-    <td>&nbsp;</td>
+    <td>証憑取得はスクリーンショットとして暫定対応</td>
     <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/heroku.fetcher.ts">ソースコード</a></td>
   </tr>
   <tr>
