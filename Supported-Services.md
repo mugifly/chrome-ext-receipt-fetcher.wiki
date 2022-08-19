@@ -10,6 +10,12 @@
     <th>リンク</th>
   </tr>
   <tr>
+    <td>Chatwork</td>
+    <td>1.0.0</td>
+    <td>&nbsp;</td>
+    <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/chatwork.fetcher.ts">ソースコード</a></td>
+  </tr>
+  <tr>
     <td>esa.io</td>
     <td>1.0.0</td>
     <td>証憑取得はスクリーンショットとして暫定対応</td>
@@ -32,11 +38,5 @@
     <td>1.0.0</td>
     <td>&nbsp;</td>
     <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/ifttt.fetcher.ts">ソースコード</a></td>
-  </tr>
-  <tr>
-    <td>Chatwork</td>
-    <td>1.0.0</td>
-    <td>&nbsp;</td>
-    <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/chatwork.fetcher.ts">ソースコード</a></td>
   </tr>
 </table>
