@@ -11,4 +11,19 @@
     <td>1.0.0</td>
     <td>&nbsp;</td>
   </tr>
+  <tr>
+    <td>GitHub</td>
+    <td>1.0.0</td>
+    <td>Organization の請求のみ</td>
+  </tr>
+  <tr>
+    <td>Heroku</td>
+    <td>1.0.0</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>IFTTT</td>
+    <td>1.0.0</td>
+    <td>&nbsp;</td>
+  </tr>
 </table>
