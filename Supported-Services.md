@@ -1,5 +1,7 @@
 # 対応サービス / Supported Service
 
+以下の Web サービスについて、請求情報、および、証憑 (領収書 PDF など) の取得に対応しています。
+
 <table>
   <tr>
     <th>サービス名</th>
@@ -31,4 +33,14 @@
     <td>&nbsp;</td>
     <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/ifttt.fetcher.ts">ソースコード</a></td>
   </tr>
+  <tr>
+    <td>Chatwork</td>
+    <td>1.0.0</td>
+    <td>&nbsp;</td>
+    <td><a href="https://github.com/mugifly/chrome-ext-receipt-fetcher/blob/master/src/fetcher/chatwork.fetcher.ts">ソースコード</a></td>
+  </tr>
 </table>
+
+※ 本アプリケーションで取得した請求情報および証憑について、その有効性は一切保証いたしません。記帳や経費の証憑としてお使いになる場合は、必ず自己責任でお願いいたします。
+
+※ 本アプリケーションの非公式プロジェクトであり、各サービスの運営元と一切関係ありません。
